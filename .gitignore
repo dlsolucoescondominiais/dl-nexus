@@ -11,6 +11,7 @@ execution/.env
 !package.json
 !package-lock.json
 !tsconfig.json
+!backend/n8n/workflows/v3/**/*.json
 
 # Permissões específicas de workflows e recursos DL Nexus
 !DL_NEXUS_V3_LOCAL/11_N8N_AGENTES_V3/**/*.json

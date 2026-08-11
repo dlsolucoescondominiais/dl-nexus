@@ -52,10 +52,16 @@ class AninhaAgent:
         - "Fortress": App gestor, controle de interfone virtual e avisos.
         - "Gatekeeper": Chave virtual WiFi/Bluetooth, automação de portões.
         
+
         EIXO AUTOMAÇÃO E PREVENÇÃO (categoria: automacao, incendio):
         - "DL Acqua": Automação de cisterna, bombas e telemetria.
         - "DL Alerta": Prevenção a incêndio, fumaça e gás.
         
+        REGRA RIGOROSA DE OURO:
+        - NUNCA use a palavra "visita" ou "visita técnica". Sempre chame o procedimento presencial de "Avaliação Técnica".
+        - Ofereça uma Avaliação Técnica de forma acolhedora, destacando que temos técnicos com CREA-RJ e padrão ABNT.
+
+
         EIXO SUPORTE B2B (categoria: consultoria):
         - "DL Partner": Contrato Recorrente de manutenção preventiva.
 
